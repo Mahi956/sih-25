@@ -1,0 +1,84 @@
+/* 🌿 Background similar to Ayurveda art pages */
+.notifications-root {
+  background: url("/home-bg.jpg") center/cover no-repeat fixed;
+  min-height: 100vh;
+  width: 100%;
+  padding: 120px 20px 50px;
+}
+
+/* Section Title */
+.noti-title {
+  text-align: center;
+  font-size: 70px;
+  font-weight: 800;
+  color: #5e6225;
+  margin-bottom:80px;
+  font-variant: small-caps;
+  margin-top: 5px ;
+}
+
+/* Notification container */
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Notification card base */
+.noti-card {
+  width: 65%;
+  padding: 22px 26px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+  position: relative;
+  transition: 0.3s ease;
+  border-left: 6px solid #2f4f29;
+  font-variant: small-caps;
+}
+
+/* Alternate left and right */
+.noti-card.left {
+  margin-left: 0;
+}
+
+.noti-card.right {
+  margin-left: auto;
+}
+
+/* Text styling */
+.noti-card h3 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #5e6225;
+  margin-bottom: 8px;
+}
+
+.noti-card p {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 4px;
+}
+
+.time {
+  font-size: 14px;
+  color: #666;
+  float: right;
+}
+
+/* Hover effect */
+.noti-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 22px rgba(0, 0, 0, 0.25);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .noti-card {
+    width: 95%;
+  }
+
+  .noti-card.right {
+    margin-left: 0;
+  }
+}
